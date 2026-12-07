@@ -28,3 +28,6 @@ def calcular_regressao(arquivo):
     beta = np.linalg.inv(X.T @ X) @ X.T @ y
 
     return beta.tolist()
+if __name__ == "__main__":
+    resultado = calcular_regressao("imoveis_lar_perfeito.csv")
+    print(resultado)
